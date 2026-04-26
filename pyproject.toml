@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minerals-risk"
+version = "0.1.0"
+description = "Critical-Minerals Supply-Chain Risk - HHI + network fragility + substitution paths"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn>=1.4",
+  "scipy",
+  "networkx>=3.2",
+  "matplotlib",
+  "seaborn",
+  "joblib",
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "httpx",
+  "ruff",
+  "jupyterlab",
+  "nbformat",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

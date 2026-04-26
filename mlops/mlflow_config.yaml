@@ -1,0 +1,7 @@
+experiment_name: "critical_minerals_supply_risk"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "18_societal_planetary"
+  project_id: "129"
